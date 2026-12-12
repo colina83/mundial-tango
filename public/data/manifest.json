@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-12T14:32:03.134Z",
+  "updatedAt": "2026-12-12T14:46:49.482Z",
   "stages": [
     {
       "stage": "clasificatoria",
-      "generatedAt": "2026-12-12T14:31:49.657Z",
+      "generatedAt": "2026-12-12T14:46:37.259Z",
       "rowCount": 545
     },
     {
       "stage": "cuartos",
-      "generatedAt": "2026-12-12T14:31:53.496Z",
+      "generatedAt": "2026-12-12T14:46:40.786Z",
       "rowCount": 292
     },
     {
       "stage": "semifinal",
-      "generatedAt": "2026-12-12T14:31:57.309Z",
+      "generatedAt": "2026-12-12T14:46:44.247Z",
       "rowCount": 159
     },
     {
       "stage": "final",
-      "generatedAt": "2026-12-12T14:32:03.131Z",
+      "generatedAt": "2026-12-12T14:46:49.480Z",
       "rowCount": 39
     }
   ]
